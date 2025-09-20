@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>dz</title>
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    </head>
+    <style>
+        .title {
+            font-family: "SUSE Mono", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            color: rgb(30, 30, 30);
+        }
+        .block-overlei{
+            height: 150px;
+            border: 1px solid black;
+            border-radius: 5px;
+            width: 550px;
+            background-image: url('img/1560231302_30.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .block-txt {
+            background-color: rgb(240, 240, 240); /* светло-серый */
+            border: 1px solid rgb(200, 200, 200); /* рамка чуть темнее */
+        border-radius: 20px;     
+        padding: 10px;           
+        width: 530px ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+     }
+     .txt{
+        font-family: "SUSE Mono", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            color: rgb(30, 30, 30);
+     }
+     .button{
+    margin-top: 10px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+     }
+     .button:hover {
+        background-color: rgb(200, 0, 0);
+     }
+    </style>
+<body class="body">
+        <div class="block-overlei"> 
+        </div>
+        <div class="block-txt">
+            <h1 class="title">Zdarova</h1>
+            <p class="txt">Дякую за роботу.Лекцiї дуже цiкавi
+            </p>
+            <p class="txt">(Ps sorry chto tak vsrato polychilos:D)</p>
+            <p></p>
+        </div>
+        <button onclick="window.open('https://www.youtube.com/watch?v=5xQuRLlP7dQ')" class="button" >Невеличкий подарунок</button>
+</body>
+</html>
